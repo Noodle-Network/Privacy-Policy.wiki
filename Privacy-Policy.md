@@ -25,7 +25,7 @@ You can choose not to provide us with certain information, but this may limit yo
 We take reasonable measures to protect your information from unauthorized access or disclosure. However, no method of transmission over the internet or electronic storage is completely secure, and we cannot guarantee the security of your information.
 
 ## Children’s Privacy
-Our Game is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe we have collected information about your child, please contact us at [Your Contact Email] and we will delete the information.
+Our Game is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe we have collected information about your child, please contact us at yanik.kraft@gmail.com and we will delete the information.
 
 ## Changes to This Privacy Policy
 We may update this Privacy Policy from time to time. If we make material changes to this policy, we will notify you by email or by posting a notice in the Game.
