@@ -33,4 +33,4 @@ We may update this Privacy Policy from time to time. If we make material changes
 ## Contact Us
 If you have any questions or concerns about this Privacy Policy, please contact us at yanik.kraft@gmail.com.
 
-This Privacy Policy is effective as of 4th of September 2023.
+This Privacy Policy is effective as of 1st of February 2024.
