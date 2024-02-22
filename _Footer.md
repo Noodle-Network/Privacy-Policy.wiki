@@ -1,1 +1,1 @@
-Select Policy here ------------------>
+Privacy Policy on the right side
